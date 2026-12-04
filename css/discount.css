@@ -1,0 +1,23 @@
+.discount{
+    margin: auto;
+    width: 1080px;
+    height: 270px;
+    background-image: url('../images/discount-img.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    text-shadow: 3px 3px 7px black;
+    div {
+        text-align: center;
+        padding-top: 87.25px;
+    }
+    button {
+        border: none;
+        padding: 5px 10px;
+        background-color: white;
+        opacity: 0.5;
+    }
+
+}
+

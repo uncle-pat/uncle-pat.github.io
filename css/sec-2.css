@@ -1,0 +1,36 @@
+.card-container {
+    width: 1080px;
+    margin: 60px auto;
+}
+
+.card {
+    height: 300px;
+    width: 530px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+}
+
+.card-left {
+    float: left;
+    background-image: url("../images/ads-img1.jpg");
+}
+
+.card-right {
+    float: right;
+    background-image: url("../images/ads-img2.jpg");
+}
+
+.card-text {
+    margin-top: 102.75px;
+    margin-left: 50px;
+    color: white;
+    text-shadow: 3px 3px 7px black;
+    h2 {
+        width: 200px;
+    }
+    a {
+        color: white;
+    }
+}
+

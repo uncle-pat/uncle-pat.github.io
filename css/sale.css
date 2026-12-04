@@ -1,0 +1,37 @@
+.header-sale {
+    text-align: center;
+    p {
+        color: #c7a17a;
+        font-style: italic;
+    }
+    h2 {
+        text-decoration: underline #96746b;
+        text-underline-offset: 10px;
+    }
+}
+
+.sale {
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 5rem;
+    height: 50vh;
+    width: 1080px;
+    border-collapse: collapse;
+}
+
+.sale-table {
+    margin-top: 40px;
+    img {
+        width: 268px;
+        margin-top: 20px;
+    }
+
+    h5 {
+        font-weight: 500;
+    }
+
+    p {
+        font-size: 13px;
+    }
+
+}

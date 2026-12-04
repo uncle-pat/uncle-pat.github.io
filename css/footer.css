@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+}
+
+.footer-section {
+    width: 100%;
+    color: white;
+    font-family: sans-serif;
+}
+
+.footer-container {
+    width: 1080px;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    z-index: 1;
+}
+
+.clear {
+    clear: both;
+}
+
+.footer-top {
+    position: relative;
+    padding: 40px 0;
+    background: url('../images/footer-img.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.55);
+    z-index: 0;
+}
+
+.footer-col {
+    float: left;
+    width: 25%;
+    padding-right: 30px;
+}
+
+.footer-col h3 {
+    margin: 0 0 18px 0;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.muted {
+    margin: 0;
+    color: #c9b9a8;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* opening hours */
+.hours-table {
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.hours-table th,
+.hours-table td {
+    padding: 2px 4px;
+    text-align: left;
+}
+
+.hours-table th {
+    text-align: center;
+    font-weight: bold;
+}
+
+.hours-table .dots {
+    font-size: 11px;
+    text-align: center;
+}
+
+/* latest post */
+.post {
+    margin-bottom: 8px;
+}
+
+.post a {
+    display: block;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.post span {
+    color: #c9b9a8;
+    font-size: 12px;
+}
+
+/* contact + search */
+.search-title {
+    margin-top: 22px;
+}
+
+.search-input {
+    display: inline-block;
+    width: 65%;
+    height: 40px;
+    padding: 0 10px;
+    border: none;
+}
+
+.search-btn {
+    display: inline-block;
+    width: 30%;
+    height: 40px;
+    border: none;
+    background-color: #d2b48c;
+    color: #222222;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.location {
+    margin-bottom: 12px;
+}
+
+.location strong {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.footer-bottom {
+    padding: 25px 0;
+    background-color: #1a1010;
+}
+
+.bottom-col {
+    float: left;
+    width: 33.33%;
+    font-size: 13px;
+}
+
+.brand {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.socials {
+    text-align: center;
+}
+
+.social {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    border-radius: 50%;
+    background-color: white;
+    color: #1a1010;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+
+.copyright {
+    text-align: right;
+}

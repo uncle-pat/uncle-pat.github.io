@@ -1,0 +1,44 @@
+.feature-container {
+    width: 1100px;
+    margin: 60px auto;
+
+    td {
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+        width: 546px;
+        height: 272px;
+        border: 10px solid white;
+        padding-left: 50px;
+        color: white;
+        text-shadow: 3px 3px 7px black;
+    }
+
+    a {
+        color: white;
+        font-size: 13px;
+        text-underline-offset: 3px;
+    }
+
+    h1 {
+        width: 50%;
+    }
+
+    .text {
+        font-size: 13px;
+    }
+
+    .img3 {
+        background-image: url('../images/ads-img3.jpg');
+    }
+    .img4 {
+        background-image: url('../images/ads-img4.jpg');
+    }
+    .img5 {
+        background-image: url('../images/ads-img5.jpg');
+    }
+    .img6 {
+        background-image: url('../images/ads-img6.jpg');
+    }
+
+}
